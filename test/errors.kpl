@@ -1,0 +1,13 @@
+Program TestErrors;
+Begin
+  (* 1. Test ky tu la (ERR_INVALIDSYMBOL) *)
+  @
+  &
+  
+  (* 2. Test loi hang ky tu (ERR_INVALIDCHARCONSTANT) *)
+  'A   (* Loi: Xuong dong khi chua dong dau nhay *)
+  ''   (* Loi: Hang ky tu rong *)
+  
+  (* 3. Test loi comment chua dong (ERR_ENDOFCOMMENT) *)
+  (* Day la comment quen dong lai...
+End.
